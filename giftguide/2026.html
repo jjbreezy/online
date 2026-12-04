@@ -7,10 +7,10 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: https:; connect-src 'self' https://www.google-analytics.com https://analytics.google.com;">
   <meta name="referrer" content="strict-origin-when-cross-origin">
 
-  <title>Jordan’s Christmas List 2026 🎄</title>
+  <title>Christmas List 2026 | Jordan Broihier</title>
   <meta name="robots" content="noindex, nofollow, noarchive, nosnippet">
   <meta name="googlebot" content="noindex, nofollow, noarchive, nosnippet">
-  <meta name="description" content="Jordan’s 2026 holiday gift guide with guidelines, budget categories, and holiday notes." />
+  <meta name="description" content="Jordan’s 2026 Christmas list with the naughty list and nice list." />
 
   <!-- Immediate Auth Check -->
   <script>
@@ -22,62 +22,111 @@
   <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Rock+Salt&display=swap" rel="stylesheet">
 
   <style>
-    /* === 2026 Refined Holiday Design Tokens (High Performance) === */
     :root {
-      --bg: #030805;
-      --panel: #0c2415;
-      --panel-elevated: #102d1a;
-      --card: #12331e;
-      --card-hover: #184227;
-      --border: rgba(154, 230, 180, 0.16);
-      --border-bright: rgba(251, 191, 36, 0.35);
-      --text: #f8faf8;
-      --muted: #cbd5cb;
-      --subtle: #879989;
-      --ruby: #e11d48;
-      --ruby-bg: rgba(30, 10, 16, 0.85);
-      --ruby-border: rgba(225, 29, 72, 0.3);
-      --ruby-text: #fda4af;
-      --gold: #fbbf24;
-      --gold-champagne: #fef08a;
-      --mint: #9ae6b4;
-      --shadow: 0 12px 32px rgba(0, 0, 0, 0.4);
-      --radius: 18px;
-      --radius-sm: 10px;
-      --maxw: 920px;
+      --bg: #0c120e;
+      --text: #f4efe6;
+      --muted: #b8c2b9;
+      --subtle: #839085;
+      --border: rgba(244, 239, 230, 0.13);
+      --brass: #cfa968;
+      --gold-bright: #f4d68c;
+      --maxw: 980px;
+      --font-body: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+      --font-heading: 'Cormorant Garamond', Georgia, serif;
+      --shine-x: 20%;
+      --shine-y: 15%;
     }
 
     * { box-sizing: border-box; }
 
     body.protected-hidden { display: none !important; }
 
+    html {
+      scroll-behavior: smooth;
+    }
+
     html, body {
       min-height: 100%;
       margin: 0;
       padding: 0;
       background-color: var(--bg);
-      background-image: radial-gradient(ellipse at 50% 0%, #0d2817 0%, #06150c 50%, #020704 100%);
       color: var(--text);
-      font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+      font-family: var(--font-body);
+      font-size: 17px;
+      line-height: 1.62;
       -webkit-font-smoothing: antialiased;
     }
 
-    /* Static Lightweight Snowflake Pattern */
-    body::before {
-      content: "";
+    /* Repeating Christmas SVG Wallpaper (Base Pine + Scroll-Animated Gold Tree Shine) */
+    .wallpaper-layer {
       position: fixed;
       inset: 0;
       pointer-events: none;
-      opacity: 0.05;
       z-index: 0;
-      background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='60' height='60'><text x='30' y='36' text-anchor='middle' font-size='18' fill='%23ffffff'>❄️</text></svg>");
-      background-size: 60px 60px;
+      background-repeat: repeat;
+      background-size: 132px 156px;
+      will-change: mask-position, -webkit-mask-position;
     }
 
-    /* Top Navigation Header (Standard Site Nav) */
+    .wallpaper-base {
+      opacity: 0.42;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='132' height='156' viewBox='0 0 132 156'%3E%3Cg fill='none' stroke='%232f503a' stroke-width='1.15' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M33 20l-9 14h5l-8 13h5l-9 15h32l-9-15h5l-8-13h5z' fill='%23172b1e' fill-opacity='0.55'/%3E%3Cpath d='M33 62v6'/%3E%3Cpath d='M33 11v4M31 13h4' stroke='%23466b51'/%3E%3Cpath d='M99 98l-9 14h5l-8 13h5l-9 15h32l-9-15h5l-8-13h5z' fill='%23172b1e' fill-opacity='0.55'/%3E%3Cpath d='M99 140v6'/%3E%3Cpath d='M99 89v4M97 91h4' stroke='%23466b51'/%3E%3Ccircle cx='99' cy='38' r='1.4' fill='%233d6249' stroke='none'/%3E%3Ccircle cx='33' cy='116' r='1.4' fill='%233d6249' stroke='none'/%3E%3Cpath d='M66 64v6M63 67h6' stroke='%2333553e' stroke-width='0.9'/%3E%3Cpath d='M0 64v6M0 67h3M132 64v6M129 67h3' stroke='%2333553e' stroke-width='0.9'/%3E%3C/g%3E%3C/svg%3E");
+    }
+
+    .wallpaper-gold {
+      opacity: 0.78;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='132' height='156' viewBox='0 0 132 156'%3E%3Cg fill='none' stroke='%23f2d48f' stroke-width='1.35' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M33 20l-9 14h5l-8 13h5l-9 15h32l-9-15h5l-8-13h5z' fill='%23d8b263' fill-opacity='0.28'/%3E%3Cpath d='M33 62v6'/%3E%3Cpath d='M33 9.5v7M29.5 13h7' stroke='%23fff0c2' stroke-width='1.3'/%3E%3Cpath d='M99 98l-9 14h5l-8 13h5l-9 15h32l-9-15h5l-8-13h5z' fill='%23d8b263' fill-opacity='0.28'/%3E%3Cpath d='M99 140v6'/%3E%3Cpath d='M99 87.5v7M95.5 91h7' stroke='%23fff0c2' stroke-width='1.3'/%3E%3Ccircle cx='99' cy='38' r='1.8' fill='%23f2d48f' stroke='none'/%3E%3Ccircle cx='33' cy='116' r='1.8' fill='%23f2d48f' stroke='none'/%3E%3Cpath d='M66 63v8M62 67h8' stroke='%23f2d48f' stroke-width='1.1'/%3E%3C/g%3E%3C/svg%3E");
+      -webkit-mask-image: linear-gradient(
+        122deg,
+        transparent 0%,
+        transparent 24%,
+        rgba(0, 0, 0, 0.3) 34%,
+        rgba(0, 0, 0, 1) 42%,
+        rgba(0, 0, 0, 0.3) 50%,
+        transparent 60%,
+        transparent 76%,
+        rgba(0, 0, 0, 0.7) 85%,
+        transparent 94%
+      );
+      mask-image: linear-gradient(
+        122deg,
+        transparent 0%,
+        transparent 24%,
+        rgba(0, 0, 0, 0.3) 34%,
+        rgba(0, 0, 0, 1) 42%,
+        rgba(0, 0, 0, 0.3) 50%,
+        transparent 60%,
+        transparent 76%,
+        rgba(0, 0, 0, 0.7) 85%,
+        transparent 94%
+      );
+      -webkit-mask-size: 260% 260%;
+      mask-size: 260% 260%;
+      -webkit-mask-position: var(--shine-x) var(--shine-y);
+      mask-position: var(--shine-x) var(--shine-y);
+      filter: drop-shadow(0 0 6px rgba(242, 212, 143, 0.35));
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+      .wallpaper-gold {
+        opacity: 0.25;
+        -webkit-mask-image: none;
+        mask-image: none;
+      }
+      .nice-reveal-wrap {
+        opacity: 1 !important;
+        transform: none !important;
+        pointer-events: auto !important;
+      }
+    }
+
+    /* Clean Top Navigation */
     .guide-nav-header {
       position: sticky;
       top: 0;
@@ -85,10 +134,10 @@
       display: flex;
       justify-content: space-between;
       align-items: center;
-      padding: 14px 28px;
-      background: rgba(3, 10, 6, 0.92);
-      backdrop-filter: blur(14px);
-      -webkit-backdrop-filter: blur(14px);
+      padding: 16px 32px;
+      background: rgba(12, 18, 14, 0.92);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
       border-bottom: 1px solid var(--border);
     }
 
@@ -101,319 +150,766 @@
 
     .guide-nav-logo {
       font-family: 'Inter', system-ui, -apple-system, sans-serif;
-      font-size: 1.4rem;
+      font-size: 1.35rem;
       font-weight: 800;
       letter-spacing: -0.04em;
-      color: #ffffff !important;
-      text-decoration: none !important;
-      flex-shrink: 0;
+      color: var(--text);
+      text-decoration: none;
+    }
+
+    .nav-sep {
+      color: var(--subtle);
+      font-size: 0.9rem;
     }
 
     .guide-nav-back {
-      display: inline-flex;
-      align-items: center;
-      gap: 5px;
       font-size: 0.85rem;
       font-weight: 500;
-      color: var(--mint) !important;
-      text-decoration: none !important;
-      padding: 5px 12px;
-      border-radius: 999px;
-      background: rgba(255, 255, 255, 0.05);
-      border: 1px solid rgba(255, 255, 255, 0.1);
-      transition: all 0.2s ease;
+      color: var(--muted);
+      text-decoration: none;
+      transition: color 0.18s ease;
       white-space: nowrap;
     }
 
     .guide-nav-back:hover {
-      color: #ffffff !important;
-      background: rgba(255, 255, 255, 0.12);
-      border-color: rgba(255, 255, 255, 0.22);
+      color: var(--text);
     }
 
     .guide-nav-links {
       display: flex;
       align-items: center;
-      gap: 10px;
+      gap: 22px;
     }
 
     .guide-nav-item {
-      color: #cbd5e1 !important;
-      text-decoration: none !important;
-      font-size: 0.9rem;
+      color: var(--muted);
+      text-decoration: none;
+      font-size: 0.88rem;
       font-weight: 500;
-      padding: 6px 14px;
-      border-radius: 999px;
-      background: rgba(255, 255, 255, 0.05);
-      border: 1px solid rgba(255, 255, 255, 0.1);
-      transition: all 0.2s ease;
+      padding: 4px 0;
+      border-bottom: 1px solid transparent;
+      transition: color 0.18s ease, border-color 0.18s ease;
       white-space: nowrap;
     }
 
-    .guide-nav-item:hover,
+    .guide-nav-item:hover {
+      color: var(--text);
+    }
+
     .guide-nav-item.active {
-      color: #ffffff !important;
-      background: rgba(255, 255, 255, 0.14);
-      border-color: rgba(255, 255, 255, 0.25);
+      color: var(--text);
+      border-bottom-color: var(--brass);
     }
 
-    @media (max-width: 768px) {
-      .guide-nav-header {
-        padding: 10px 16px;
-        gap: 10px;
-      }
-      .guide-nav-links {
-        overflow-x: auto;
-        padding-bottom: 2px;
-        gap: 6px;
-        -webkit-overflow-scrolling: touch;
-      }
-      .guide-nav-item {
-        padding: 5px 10px;
-        font-size: 0.82rem;
-      }
-      .guide-nav-back {
-        font-size: 0.78rem;
-        padding: 4px 8px;
-      }
-    }
-
-    /* Container */
+    /* Page Container (Center Aligned) */
     .container {
+      position: relative;
+      z-index: 1;
       max-width: var(--maxw);
       margin: 0 auto;
-      padding: 24px 24px 80px 24px;
+      padding: 64px 24px 110px;
+      text-align: center;
+    }
+
+    /* Masthead */
+    .masthead {
+      padding-bottom: 40px;
+      margin-bottom: 48px;
+    }
+
+    .masthead h1 {
+      font-family: var(--font-heading);
+      font-size: clamp(3.6rem, 9vw, 5.8rem);
+      font-weight: 600;
+      letter-spacing: -0.02em;
+      line-height: 1.02;
+      margin: 0 0 18px;
+      color: var(--text);
+      text-shadow: 0 6px 28px rgba(0, 0, 0, 0.6);
+    }
+
+    .masthead h1 em {
+      font-style: italic;
+      font-weight: 400;
+      color: var(--gold-bright);
+    }
+
+    .masthead-intro {
+      color: var(--muted);
+      font-size: 1.1rem;
+      line-height: 1.65;
+      margin: 0 auto;
+      max-width: 620px;
+    }
+
+    /* Sections */
+    .list-section {
+      margin-bottom: 48px;
+      scroll-margin-top: 88px;
+    }
+
+    /* ============================================================
+       Aged Santa Parchment Scroll (Softened Texture + Scroll Unroll)
+       ============================================================ */
+    .parchment-scroll-wrap {
+      position: relative;
+      max-width: 790px;
+      margin: 0 auto;
+      transform: rotate(-0.45deg);
+      filter: drop-shadow(0 26px 40px rgba(0, 0, 0, 0.62));
+    }
+
+    .scroll-roll {
+      position: relative;
+      z-index: 3;
+      height: 32px;
+      margin: 0 -14px;
+      border-radius: 16px;
+      background-color: #d8c29a;
+      background-image:
+        linear-gradient(
+          180deg,
+          rgba(92, 62, 26, 0.56) 0%,
+          rgba(255, 248, 232, 0.52) 26%,
+          rgba(255, 250, 238, 0.64) 40%,
+          rgba(186, 146, 88, 0.25) 62%,
+          rgba(86, 54, 20, 0.62) 88%,
+          rgba(52, 30, 10, 0.8) 100%
+        ),
+        url("textures/parchment.jpg");
+      background-size: 100% 100%, cover;
+      background-position: center;
+      border: 1px solid rgba(92, 60, 24, 0.55);
+      box-shadow:
+        inset 0 2px 3px rgba(255, 248, 230, 0.55),
+        inset 0 -3px 6px rgba(68, 42, 14, 0.45),
+        0 6px 14px rgba(0, 0, 0, 0.45);
+    }
+
+    .scroll-roll::before,
+    .scroll-roll::after {
+      content: "";
+      position: absolute;
+      top: 3px;
+      bottom: 3px;
+      width: 14px;
+      border-radius: 50%;
+      background: radial-gradient(circle at 50% 50%, #583916 22%, #b58d52 48%, #eedab4 72%, #7c5628 100%);
+      border: 1px solid rgba(74, 46, 18, 0.55);
+    }
+
+    .scroll-roll::before { left: 4px; }
+    .scroll-roll::after { right: 4px; }
+
+    .scroll-roll-top {
+      margin-bottom: -10px;
+    }
+
+    .scroll-roll-bottom {
+      margin-top: -10px;
+      height: 32px;
+      border-radius: 16px;
+    }
+
+    .scroll-body-clip {
+      overflow: hidden;
+      will-change: max-height;
+    }
+
+    .naughty-paper {
+      position: relative;
+      background-color: #f1e6cf;
+      background-image:
+        linear-gradient(175deg, rgba(247, 239, 222, 0.62) 0%, rgba(241, 229, 204, 0.56) 55%, rgba(235, 220, 190, 0.58) 100%),
+        url("textures/parchment.jpg");
+      background-size: 100% 100%, max(100%, 720px) auto;
+      background-position: center top;
+      background-repeat: no-repeat, repeat-y;
+      color: #26180c;
+      padding: 36px 48px 50px;
+      border-left: 1px solid rgba(114, 78, 38, 0.38);
+      border-right: 1px solid rgba(114, 78, 38, 0.38);
+      box-shadow:
+        inset 16px 0 32px rgba(108, 70, 28, 0.16),
+        inset -16px 0 32px rgba(108, 70, 28, 0.16),
+        inset 0 20px 24px rgba(78, 48, 16, 0.2),
+        inset 0 -20px 24px rgba(78, 48, 16, 0.18);
+    }
+
+    .naughty-paper-inner {
       position: relative;
       z-index: 1;
     }
 
-    /* Hero Section (Invisible Box, Same Proportions, No Pill) */
-    header.hero-card {
-      background: transparent;
-      border: none;
-      box-shadow: none;
-      padding: clamp(28px, 5vw, 44px) 0 20px 0;
-      margin-bottom: 16px;
-      position: relative;
+    .naughty-header {
+      text-align: center;
+      margin-bottom: 30px;
     }
 
-    h1.hero-title {
-      font-family: 'Cormorant Garamond', Georgia, serif;
-      font-size: clamp(2.6rem, 6.5vw, 4.2rem);
-      font-weight: 600;
-      letter-spacing: -0.02em;
-      margin: 0 0 12px 0;
-      line-height: 1.1;
-      color: #ffffff;
+    .naughty-title {
+      font-family: 'Rock Salt', cursive;
+      font-size: clamp(2rem, 4.8vw, 2.85rem);
+      font-weight: 400;
+      line-height: 1.25;
+      margin: 0 0 14px;
+      color: #7c141c;
+      letter-spacing: 0.02em;
+      text-shadow: 1px 1px 0 rgba(255, 248, 232, 0.55);
+      transform: rotate(-1.1deg);
     }
 
-    header.hero-card p {
-      color: var(--muted);
-      font-size: 1.1rem;
-      line-height: 1.6;
+    .naughty-subtitle {
       margin: 0;
-      max-width: 720px;
+      font-family: var(--font-heading);
+      font-size: clamp(1.45rem, 3vw, 1.85rem);
+      font-weight: 700;
+      color: #2f1d0e;
+      text-decoration: underline;
+      text-decoration-thickness: 1.5px;
+      text-underline-offset: 6px;
+      letter-spacing: 0.01em;
     }
 
-    .draft-banner {
-      margin-top: 20px;
-      padding: 14px 20px;
-      background: var(--panel);
-      border: 1px dashed var(--border-bright);
-      border-radius: var(--radius-sm);
-      display: flex;
-      align-items: center;
-      gap: 12px;
-      font-size: 0.95rem;
-      color: var(--muted);
+    .skip-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 24px 36px;
+      text-align: center;
     }
 
-    .draft-banner strong {
-      color: var(--gold-champagne);
+    .skip-item:last-child:nth-child(odd) {
+      grid-column: 1 / -1;
+      max-width: 400px;
+      margin: 0 auto;
     }
 
-    /* Section Headings with Divider Lines */
-    h2.section-heading {
-      font-family: 'Cormorant Garamond', Georgia, serif;
+    .skip-item h3 {
+      font-family: 'Caveat', cursive;
       font-size: 1.85rem;
-      font-weight: 600;
-      letter-spacing: -0.01em;
-      margin: 44px 0 12px 0;
-      color: #ffffff;
-      display: flex;
-      align-items: center;
-      gap: 12px;
+      font-weight: 700;
+      line-height: 1.1;
+      color: #84151e;
+      margin: 0 0 6px;
     }
 
-    h2.section-heading::after {
+    .skip-item p {
+      margin: 0;
+      font-size: 0.96rem;
+      color: #352416;
+      line-height: 1.55;
+    }
+
+    /* ============================================================
+       Scroll-Gated Reveal for Divider & The Nice List
+       ============================================================ */
+    .nice-reveal-wrap {
+      opacity: 0;
+      transform: translateY(36px);
+      pointer-events: none;
+      transition: opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1), transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .nice-reveal-wrap.is-revealed {
+      opacity: 1;
+      transform: translateY(0);
+      pointer-events: auto;
+    }
+
+    /* Horizontal Divider */
+    .section-divider {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 18px;
+      margin: 72px auto 44px;
+      max-width: 740px;
+    }
+
+    .section-divider::before,
+    .section-divider::after {
       content: "";
       flex: 1;
       height: 1px;
-      background: var(--border);
+      background: linear-gradient(90deg, transparent, rgba(207, 169, 104, 0.6), transparent);
     }
 
-    .section-intro-text {
-      color: var(--muted);
-      font-size: 0.95rem;
-      line-height: 1.55;
-      margin: 0 0 18px 0;
+    .divider-star {
+      width: 18px;
+      height: 18px;
+      color: var(--brass);
+      flex-shrink: 0;
     }
 
-    /* The Naughty List Tiles Grid */
-    .naughty-grid {
+    /* ============================================================
+       The Nice List: Edgeless Soft Dark Blur Backdrop (No Box Edge!)
+       ============================================================ */
+    .nice-stage {
+      position: relative;
+      padding: 36px 24px 48px;
+    }
+
+    /* Feathered, edgeless atmospheric blur behind the entire Nice List */
+    .nice-stage::before {
+      content: "";
+      position: absolute;
+      inset: -44px -56px;
+      z-index: 0;
+      pointer-events: none;
+      background: radial-gradient(
+        ellipse at 50% 48%,
+        rgba(5, 10, 7, 0.84) 0%,
+        rgba(5, 10, 7, 0.68) 48%,
+        rgba(5, 10, 7, 0.28) 74%,
+        transparent 100%
+      );
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      -webkit-mask-image: radial-gradient(ellipse at 50% 50%, #000 42%, rgba(0, 0, 0, 0.6) 68%, transparent 98%);
+      mask-image: radial-gradient(ellipse at 50% 50%, #000 42%, rgba(0, 0, 0, 0.6) 68%, transparent 98%);
+    }
+
+    .nice-stage > * {
+      position: relative;
+      z-index: 1;
+    }
+
+    .nice-header {
+      margin: 0 auto 140px;
+    }
+
+    .nice-title {
+      font-family: var(--font-heading);
+      font-size: clamp(3.3rem, 7.5vw, 5rem);
+      font-weight: 600;
+      line-height: 1.04;
+      margin: 0 0 12px;
+      color: #fffaf0;
+      text-shadow:
+        0 4px 24px rgba(0, 0, 0, 0.92),
+        0 2px 6px rgba(0, 0, 0, 0.88);
+    }
+
+    /* No underline, "Do" in italics */
+    .nice-subtitle {
+      margin: 0;
+      font-family: var(--font-heading);
+      font-size: clamp(1.42rem, 2.9vw, 1.85rem);
+      font-weight: 500;
+      color: var(--gold-bright);
+      letter-spacing: 0.015em;
+      text-shadow: 0 2px 14px rgba(0, 0, 0, 0.9);
+    }
+
+    .nice-subtitle em {
+      font-style: italic;
+      font-weight: 600;
+    }
+
+    /* ============================================================
+       The Nice List: 2-Column 1:1 Square Presents + Wide Matching Ribbons
+       ============================================================ */
+    .nice-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-      gap: 14px;
-      margin-bottom: 36px;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 136px 40px;
     }
 
-    .naughty-tile {
-      background: var(--ruby-bg);
-      border: 1px solid var(--ruby-border);
-      border-radius: var(--radius-sm);
-      padding: 18px 20px;
+    .present-box {
+      position: relative;
+      aspect-ratio: 1 / 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 32px 24px;
+      border-radius: 0; /* True square edges */
+      background-position: center;
+      background-repeat: no-repeat;
+      background-size: max(100%, 460px) max(100%, 460px);
+      /* 3D directional bevel outline — lighter top, much darker bottom edge */
+      border-top: 1px solid rgba(255, 248, 230, 0.3);
+      border-left: 1px solid rgba(255, 248, 230, 0.14);
+      border-right: 1px solid rgba(255, 248, 230, 0.12);
+      border-bottom: 3px solid rgba(3, 6, 4, 0.96);
+      box-shadow:
+        0 30px 56px rgba(0, 0, 0, 0.82),
+        0 10px 18px rgba(0, 0, 0, 0.68),
+        inset 0 1px 0 rgba(255, 255, 255, 0.22),
+        inset 0 -14px 22px rgba(0, 0, 0, 0.52),
+        inset 0 0 24px rgba(0, 0, 0, 0.22);
+      transition: transform 0.22s ease, box-shadow 0.22s ease;
+    }
+
+    .present-box:hover {
+      transform: translateY(-4px);
+      box-shadow:
+        0 36px 66px rgba(0, 0, 0, 0.88),
+        0 14px 22px rgba(0, 0, 0, 0.72),
+        inset 0 1px 0 rgba(255, 255, 255, 0.3),
+        inset 0 -14px 22px rgba(0, 0, 0, 0.48),
+        inset 0 0 24px rgba(0, 0, 0, 0.18);
+    }
+
+    .present-box.span-center {
+      grid-column: 1 / -1;
+      width: calc(50% - 20px);
+      margin: 0 auto;
+    }
+
+    /* 6 Real Generated Wrapping Paper Textures */
+    .wrap-plaid {
+      background-color: #133320;
+      background-image: url("textures/wrap-plaid.jpg");
+    }
+
+    .wrap-snowflakes {
+      background-color: #6b1723;
+      background-image: url("textures/wrap-snowflakes.jpg");
+    }
+
+    .wrap-stars {
+      background-color: #12243b;
+      background-image: url("textures/wrap-stars.jpg");
+    }
+
+    .wrap-stripes {
+      background-color: #143624;
+      background-image: url("textures/wrap-stripes.jpg");
+    }
+
+    .wrap-holly {
+      background-color: #52131c;
+      background-image: url("textures/wrap-holly.jpg");
+    }
+
+    .wrap-diamonds {
+      background-color: #182f24;
+      background-image: url("textures/wrap-diamonds.jpg");
+    }
+
+    /* Flat Wide Satin-Metallic Ribbons Crossing Vertically & Horizontally Behind Label */
+    .ribbon-v,
+    .ribbon-h {
+      position: absolute;
+      pointer-events: none;
+      z-index: 1;
+    }
+
+    .ribbon-v {
+      top: 0;
+      bottom: 0;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 44px;
+      border-left: 1px solid rgba(255, 255, 255, 0.24);
+      border-right: 1px solid rgba(0, 0, 0, 0.32);
+      box-shadow:
+        -2px 0 5px rgba(0, 0, 0, 0.36),
+        3px 0 6px rgba(0, 0, 0, 0.42),
+        inset 3px 0 0 rgba(255, 255, 255, 0.1),
+        inset -3px 0 0 rgba(0, 0, 0, 0.12);
+    }
+
+    .ribbon-h {
+      left: 0;
+      right: 0;
+      top: 50%;
+      transform: translateY(-50%);
+      height: 44px;
+      border-top: 1px solid rgba(255, 255, 255, 0.24);
+      border-bottom: 1px solid rgba(0, 0, 0, 0.36);
+      box-shadow:
+        0 -2px 5px rgba(0, 0, 0, 0.34),
+        0 4px 7px rgba(0, 0, 0, 0.48),
+        inset 0 3px 0 rgba(255, 255, 255, 0.1),
+        inset 0 -3px 0 rgba(0, 0, 0, 0.14);
+    }
+
+    /* Flat Satin-Metallic Shading (Sheen Runs ALONG Length, Not Cylindrical Across Width) */
+    /* Metallic Gold */
+    .ribbon-gold .ribbon-v {
+      background:
+        linear-gradient(180deg, #b88c3a 0%, #dfc071 22%, #cfa550 52%, #b58734 82%, #8b631e 100%);
+    }
+    .ribbon-gold .ribbon-h {
+      background:
+        linear-gradient(90deg, #987027 0%, #d4b05e 26%, #e2c478 52%, #c39742 78%, #8e6620 100%);
+    }
+
+    /* Metallic Silver */
+    .ribbon-silver .ribbon-v {
+      background:
+        linear-gradient(180deg, #a6b0b8 0%, #d5dce2 22%, #c1c9d0 52%, #a2acb5 82%, #7e8891 100%);
+    }
+    .ribbon-silver .ribbon-h {
+      background:
+        linear-gradient(90deg, #8b959e 0%, #cad2d9 26%, #dde3e8 52%, #b7c0c8 78%, #828c95 100%);
+    }
+
+    /* Metallic Crimson */
+    .ribbon-crimson .ribbon-v {
+      background:
+        linear-gradient(180deg, #8a1b26 0%, #b82c3a 22%, #a1212e 52%, #841823 82%, #610f17 100%);
+    }
+    .ribbon-crimson .ribbon-h {
+      background:
+        linear-gradient(90deg, #70131d 0%, #aa2532 26%, #bf3240 52%, #961d29 78%, #68111a 100%);
+    }
+
+    /* Metallic Emerald */
+    .ribbon-emerald .ribbon-v {
+      background:
+        linear-gradient(180deg, #11572d 0%, #1f8046 22%, #186b3a 52%, #10522a 82%, #0a381c 100%);
+    }
+    .ribbon-emerald .ribbon-h {
+      background:
+        linear-gradient(90deg, #0d4423 0%, #1b733e 26%, #248a4d 52%, #156234 78%, #0b3c1f 100%);
+    }
+
+    /* Photorealistic Side-View Metallic Foil Star Bow on Top of Each Present */
+    .present-bow-img {
+      position: absolute;
+      bottom: calc(100% - 10px);
+      left: 50%;
+      transform: translateX(-50%);
+      width: 164px;
+      height: auto;
+      z-index: 4;
+      pointer-events: none;
+      filter: drop-shadow(0 10px 12px rgba(0, 0, 0, 0.72));
+      user-select: none;
+    }
+
+    /* Decorative Paper Gift Label Inside Each Square Present */
+    .gift-label {
+      position: relative;
+      z-index: 2;
+      width: 100%;
+      max-width: 326px;
+      background:
+        linear-gradient(168deg, #fbf6ea 0%, #f4ead6 60%, #ece0c6 100%);
+      color: #211810;
+      padding: 22px 20px 20px;
+      text-align: center;
+      border: 1px solid #c5a468;
+      outline: 3px solid #f7f0e0;
+      box-shadow:
+        0 14px 28px rgba(0, 0, 0, 0.56),
+        0 2px 6px rgba(0, 0, 0, 0.36),
+        inset 0 0 0 1px rgba(176, 134, 62, 0.35);
       display: flex;
       flex-direction: column;
-      justify-content: flex-start;
-      transition: border-color 0.2s ease, transform 0.2s ease;
-    }
-
-    .naughty-tile:hover {
-      border-color: rgba(225, 29, 72, 0.55);
-      transform: translateY(-2px);
-    }
-
-    .naughty-tile-header {
-      display: flex;
       align-items: center;
       gap: 10px;
-      margin-bottom: 8px;
     }
 
-    .naughty-tile-header h4 {
-      margin: 0;
-      font-size: 1.05rem;
-      color: var(--ruby-text);
-      font-weight: 600;
+    .gift-label::before {
+      content: "";
+      position: absolute;
+      inset: 6px;
+      border: 1px solid rgba(168, 128, 58, 0.5);
+      pointer-events: none;
     }
 
-    .naughty-tile p {
-      margin: 0;
-      font-size: 0.88rem;
-      color: var(--muted);
-      line-height: 1.5;
+    .label-ornament {
+      position: absolute;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 10px;
+      height: 10px;
+      color: #b48739;
+      background: #f6eedc;
+      padding: 0 2px;
+      pointer-events: none;
     }
 
-    /* Shop by Budget Grid */
-    .budget-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-      gap: 14px;
-      margin-bottom: 36px;
+    .label-ornament-top { top: 1px; }
+    .label-ornament-bottom { bottom: 1px; }
+
+    .present-icon {
+      width: 42px;
+      height: 42px;
+      flex-shrink: 0;
+      filter: drop-shadow(0 2px 4px rgba(40, 26, 12, 0.2));
     }
 
-    .budget-card {
-      background: var(--panel);
-      border: 1px solid var(--border);
-      border-radius: var(--radius-sm);
-      padding: 20px;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      transition: border-color 0.2s ease, transform 0.2s ease;
-    }
-
-    .budget-card:hover {
-      border-color: var(--border-bright);
-      transform: translateY(-2px);
-    }
-
-    .budget-header {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      margin-bottom: 8px;
-    }
-
-    .budget-title {
-      font-size: 1.05rem;
-      font-weight: 600;
-      color: #ffffff;
-      margin: 0;
-    }
-
-    .budget-badge {
-      font-size: 0.72rem;
+    .gift-name {
+      font-family: var(--font-heading);
+      font-size: 1.48rem;
       font-weight: 700;
-      padding: 3px 8px;
-      border-radius: 999px;
-      background: rgba(251, 191, 36, 0.12);
-      border: 1px solid rgba(251, 191, 36, 0.25);
-      color: var(--gold);
-    }
-
-    .budget-desc {
-      font-size: 0.88rem;
-      color: var(--muted);
-      line-height: 1.45;
+      line-height: 1.15;
       margin: 0;
+      color: #1c140d;
     }
 
-    /* Preferences Grid (No Clothing Sizes) */
-    .preferences-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-      gap: 14px;
-      margin-bottom: 32px;
+    .gift-note {
+      margin: 0;
+      font-size: 0.88rem;
+      color: #4b3d30;
+      line-height: 1.45;
+      max-width: 266px;
     }
 
-    .pref-item {
-      background: var(--panel);
-      border: 1px solid var(--border);
-      border-radius: var(--radius-sm);
-      padding: 16px 20px;
-      transition: border-color 0.2s ease;
+    .gift-price-inline {
+      font-size: 0.9rem;
+      font-weight: 700;
+      color: #841c25;
     }
 
-    .pref-item:hover {
-      border-color: rgba(154, 230, 180, 0.35);
+    /* Tactile Foil-Stamped Buy Link Button with Price Inside */
+    .gift-link {
+      position: relative;
+      overflow: hidden;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      margin-top: 4px;
+      padding: 9px 18px;
+      font-size: 0.85rem;
+      font-weight: 700;
+      letter-spacing: 0.015em;
+      color: #fbf5e6;
+      text-decoration: none;
+      background: linear-gradient(180deg, #1d472e 0%, #112d1c 100%);
+      border: 1.5px solid #c59845;
+      border-radius: 3px;
+      box-shadow:
+        inset 0 1px 0 rgba(255, 242, 198, 0.35),
+        0 4px 10px rgba(24, 16, 8, 0.28);
+      transition: transform 0.16s ease, box-shadow 0.18s ease, background 0.18s ease;
+      white-space: nowrap;
     }
 
-    .pref-item .label {
-      font-size: 0.72rem;
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
-      color: var(--subtle);
-      margin-bottom: 4px;
+    .gift-link::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: -120%;
+      width: 75%;
+      height: 100%;
+      background: linear-gradient(110deg, transparent 0%, rgba(255, 238, 185, 0.34) 50%, transparent 100%);
+      transition: left 0.45s ease;
+      pointer-events: none;
+    }
+
+    .gift-link:hover::before {
+      left: 140%;
+    }
+
+    .gift-link:hover {
+      background: linear-gradient(180deg, #245739 0%, #153823 100%);
+      transform: translateY(-1.5px);
+      box-shadow:
+        inset 0 1px 0 rgba(255, 245, 208, 0.5),
+        0 6px 14px rgba(24, 16, 8, 0.36);
+    }
+
+    .gift-link .btn-price {
+      color: #f4d68c;
+      font-variant-numeric: tabular-nums;
+      padding-left: 8px;
+      border-left: 1px solid rgba(244, 214, 140, 0.35);
+    }
+
+    .gift-link .link-arrow {
+      display: inline-block;
+      color: #f3d488;
+      transition: transform 0.18s ease;
+    }
+
+    .gift-link:hover .link-arrow {
+      transform: translate(2px, -2px);
+    }
+
+    .gift-tag-inline {
       font-weight: 600;
-    }
-
-    .pref-item .val {
-      font-size: 1.05rem;
-      font-weight: 600;
-      color: #ffffff;
+      font-style: italic;
+      font-family: var(--font-heading);
+      color: #6c5328;
+      font-size: 1.04rem;
     }
 
     /* Footer */
     footer.page-footer {
-      text-align: center;
-      margin-top: 60px;
+      margin-top: 84px;
       padding-top: 24px;
       border-top: 1px solid var(--border);
       color: var(--subtle);
-      font-size: 0.85rem;
+      font-size: 0.86rem;
+      text-align: center;
+    }
+
+    footer.page-footer p {
+      margin: 4px 0;
+    }
+
+    /* Responsive */
+    @media (max-width: 780px) {
+      .guide-nav-header {
+        padding: 12px 16px;
+        gap: 12px;
+      }
+      .guide-nav-links {
+        overflow-x: auto;
+        gap: 14px;
+        -webkit-overflow-scrolling: touch;
+      }
+      .container {
+        padding: 40px 16px 80px;
+      }
+      .parchment-scroll-wrap {
+        transform: none;
+      }
+      .scroll-roll {
+        margin: 0 -6px;
+      }
+      .naughty-paper {
+        padding: 32px 22px 40px;
+      }
+      .nice-stage {
+        padding: 24px 6px 36px;
+      }
+      .nice-stage::before {
+        inset: -24px -16px;
+      }
+      .skip-grid,
+      .nice-grid {
+        grid-template-columns: 1fr;
+      }
+      .nice-grid {
+        gap: 116px;
+      }
+      .present-box.span-center {
+        width: 100%;
+      }
+      .present-box {
+        padding: 24px 18px;
+      }
+      .present-bow-img {
+        width: 140px;
+      }
+      .ribbon-v { width: 38px; }
+      .ribbon-h { height: 38px; }
+      .nice-header {
+        margin-bottom: 110px;
+      }
     }
   </style>
 </head>
 <body class="protected-hidden">
 
-  <!-- Top Navigation Header -->
+  <!-- Christmas SVG Wallpaper Layers -->
+  <div class="wallpaper-layer wallpaper-base" aria-hidden="true"></div>
+  <div class="wallpaper-layer wallpaper-gold" aria-hidden="true"></div>
+
+  <!-- Clean Top Navigation Header -->
   <header class="guide-nav-header">
     <div class="guide-nav-brand">
-      <a class="guide-nav-logo" href="../index.html">JJB.</a>
-      <a class="guide-nav-back" href="index.html">← Back to Gift Guides</a>
+      <a class="guide-nav-logo" href="../index.html">JJB</a>
+      <span class="nav-sep" aria-hidden="true">/</span>
+      <a class="guide-nav-back" href="index.html">Gift Guides</a>
     </div>
-    <nav class="guide-nav-links">
+    <nav class="guide-nav-links" aria-label="Primary">
       <a class="guide-nav-item" href="../index.html">Home</a>
       <a class="guide-nav-item" href="../resume.html" rel="nofollow">Resume</a>
       <a class="guide-nav-item" href="../photography.html">Photography</a>
@@ -425,131 +921,411 @@
 
   <main class="container">
 
-    <!-- Top Section (Clean, Invisible Box, No Pill) -->
-    <header class="hero-card">
-      <h1 class="hero-title">
-        Jordan’s Christmas List 2026 🎄
-      </h1>
-
-      <p>A curated collection of gift ideas, general preferences, and guidelines for the 2026 holiday season.</p>
-
-      <div class="draft-banner">
-        <span>🎁</span>
-        <span><strong>Holiday 2026 in progress:</strong> Specific items and links will be added closer to the holiday season. Guidelines and preferences below are active!</span>
-      </div>
+    <!-- Center-Aligned Masthead -->
+    <header class="masthead">
+      <h1>Christmas List <em>2026</em></h1>
+      <p class="masthead-intro">
+        A short list of things I’d actually use this year.<br>
+        Please read The Naughty List first and coordinate with others so we don’t end up with duplicates.
+      </p>
     </header>
 
-    <!-- The Naughty List (Placed at the TOP of the content) -->
-    <h2 class="section-heading">🚫 The Naughty List</h2>
-    <p class="section-intro-text">To keep things zero-waste and avoid clutter or duplicates, here are items I already have in abundance:</p>
+    <!-- Aged Santa Parchment Scroll: The Naughty List -->
+    <section class="list-section" id="naughty-list" aria-labelledby="naughty-heading">
+      <div class="parchment-scroll-wrap" id="naughty-scroll-wrap">
+        <div class="scroll-roll scroll-roll-top" aria-hidden="true"></div>
 
-    <div class="naughty-grid">
-      <div class="naughty-tile">
-        <div class="naughty-tile-header">
-          <span class="naughty-icon">📚</span>
-          <h4>Physical Books</h4>
+        <div class="scroll-body-clip" id="naughty-scroll-clip">
+          <div class="naughty-paper" id="naughty-paper">
+            <div class="naughty-paper-inner">
+              <div class="naughty-header">
+                <h2 class="naughty-title" id="naughty-heading">The Naughty List</h2>
+                <p class="naughty-subtitle">(Do Not Buy Me These Things)</p>
+              </div>
+
+              <div class="skip-grid">
+                <div class="skip-item">
+                  <h3>Physical Books</h3>
+                  <p>I only read on Kindle.</p>
+                </div>
+                <div class="skip-item">
+                  <h3>Clothing</h3>
+                  <p>No items of clothing except for items that I specifically ask for. Zero exceptions.</p>
+                </div>
+                <div class="skip-item">
+                  <h3>Wall Art &amp; Prints</h3>
+                  <p>Our walls are full.</p>
+                </div>
+                <div class="skip-item">
+                  <h3>Electronics</h3>
+                  <p>Chargers, generic earbuds, and novelty desk gadgets. Trying to cut down on e-waste.</p>
+                </div>
+                <div class="skip-item">
+                  <h3>Lotions &amp; Skincare</h3>
+                  <p>Sensitive skin, so I stick to products I already know work for me.</p>
+                </div>
+              </div>
+            </div>
+          </div>
         </div>
-        <p>I read exclusively on Kindle now. My digital queue is already backed up!</p>
+
+        <div class="scroll-roll scroll-roll-bottom" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <!-- Revealed only after user begins scrolling the Naughty List -->
+    <div class="nice-reveal-wrap" id="nice-reveal-wrap">
+      <!-- Horizontal Divider -->
+      <div class="section-divider" aria-hidden="true">
+        <svg class="divider-star" viewBox="0 0 24 24" fill="currentColor">
+          <path d="M12 2l2.2 7.8L22 12l-7.8 2.2L12 22l-2.2-7.8L2 12l7.8-2.2z"/>
+        </svg>
       </div>
 
-      <div class="naughty-tile">
-        <div class="naughty-tile-header">
-          <span class="naughty-icon">👕</span>
-          <h4>Standard Clothes</h4>
+      <!-- The Nice List: Edgeless Soft Blur Backdrop + 9 Square Wrapped Presents -->
+      <section class="list-section" id="nice-list" aria-labelledby="nice-heading">
+        <div class="nice-stage">
+          <div class="nice-header">
+            <h2 class="nice-title" id="nice-heading">The Nice List</h2>
+            <p class="nice-subtitle">(<em>Do</em> Buy Me These Things)</p>
+          </div>
+
+          <div class="nice-grid">
+            <!-- 1. Cash -->
+            <article class="present-box wrap-plaid ribbon-gold">
+              <span class="ribbon-v" aria-hidden="true"></span>
+              <span class="ribbon-h" aria-hidden="true"></span>
+              <img class="present-bow-img" src="textures/bow-gold.png" alt="" aria-hidden="true">
+              <div class="gift-label">
+                <svg class="label-ornament label-ornament-top" viewBox="0 0 12 12" fill="currentColor" aria-hidden="true"><path d="M6 0l2 4 4 2-4 2-2 4-2-4-4-2 4-2z"/></svg>
+                <svg class="label-ornament label-ornament-bottom" viewBox="0 0 12 12" fill="currentColor" aria-hidden="true"><path d="M6 0l2 4 4 2-4 2-2 4-2-4-4-2 4-2z"/></svg>
+                <svg class="present-icon" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+                  <rect x="6" y="13" width="36" height="22" rx="2" fill="#215435" stroke="#a67c33" stroke-width="2"/>
+                  <rect x="10" y="17" width="28" height="14" rx="1" stroke="#8ed1a2" stroke-width="1.2"/>
+                  <circle cx="24" cy="24" r="5" fill="#143822" stroke="#f3d68e" stroke-width="1.5"/>
+                  <text x="24" y="27.5" text-anchor="middle" font-size="9.5" font-weight="700" fill="#f3d68e" font-family="Georgia, serif">$</text>
+                </svg>
+                <h3 class="gift-name">Cash</h3>
+                <p class="gift-note">Cash is king. It might go to a run belt.</p>
+                <span class="gift-price-inline">Any amount</span>
+                <span class="gift-tag-inline">Always appreciated</span>
+              </div>
+            </article>
+
+            <!-- 2. Gift Cards -->
+            <article class="present-box wrap-snowflakes ribbon-silver">
+              <span class="ribbon-v" aria-hidden="true"></span>
+              <span class="ribbon-h" aria-hidden="true"></span>
+              <img class="present-bow-img" src="textures/bow-silver.png" alt="" aria-hidden="true">
+              <div class="gift-label">
+                <svg class="label-ornament label-ornament-top" viewBox="0 0 12 12" fill="currentColor" aria-hidden="true"><path d="M6 0l2 4 4 2-4 2-2 4-2-4-4-2 4-2z"/></svg>
+                <svg class="label-ornament label-ornament-bottom" viewBox="0 0 12 12" fill="currentColor" aria-hidden="true"><path d="M6 0l2 4 4 2-4 2-2 4-2-4-4-2 4-2z"/></svg>
+                <svg class="present-icon" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+                  <rect x="6" y="13" width="36" height="22" rx="3" fill="#24313d" stroke="#8a7246" stroke-width="2"/>
+                  <rect x="6" y="19" width="36" height="5" fill="#d4af5f"/>
+                  <rect x="11" y="28" width="11" height="3" rx="1" fill="#eef3f6" opacity="0.85"/>
+                  <circle cx="35" cy="29.5" r="2.5" fill="#f3d68e"/>
+                </svg>
+                <h3 class="gift-name">Gift Cards</h3>
+                <p class="gift-note">Amazon, Aesop, Buck Mason, or J.Crew.</p>
+                <span class="gift-price-inline">Any amount</span>
+                <span class="gift-tag-inline">Zero waste &amp; easy</span>
+              </div>
+            </article>
+
+            <!-- 3. Philips Hue OmniGlow -->
+            <article class="present-box wrap-stars ribbon-gold">
+              <span class="ribbon-v" aria-hidden="true"></span>
+              <span class="ribbon-h" aria-hidden="true"></span>
+              <img class="present-bow-img" src="textures/bow-gold.png" alt="" aria-hidden="true">
+              <div class="gift-label">
+                <svg class="label-ornament label-ornament-top" viewBox="0 0 12 12" fill="currentColor" aria-hidden="true"><path d="M6 0l2 4 4 2-4 2-2 4-2-4-4-2 4-2z"/></svg>
+                <svg class="label-ornament label-ornament-bottom" viewBox="0 0 12 12" fill="currentColor" aria-hidden="true"><path d="M6 0l2 4 4 2-4 2-2 4-2-4-4-2 4-2z"/></svg>
+                <svg class="present-icon" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+                  <defs>
+                    <linearGradient id="hueGrad" x1="8" y1="36" x2="40" y2="12" gradientUnits="userSpaceOnUse">
+                      <stop offset="0%" stop-color="#e86f24"/>
+                      <stop offset="50%" stop-color="#eab308"/>
+                      <stop offset="100%" stop-color="#7c3aed"/>
+                    </linearGradient>
+                  </defs>
+                  <path d="M9 35 C13 18, 22 14, 26 24 C30 34, 36 28, 39 13" stroke="url(#hueGrad)" stroke-width="5.5" stroke-linecap="round"/>
+                  <path d="M9 35 C13 18, 22 14, 26 24 C30 34, 36 28, 39 13" stroke="#fff9e6" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="2 5"/>
+                  <circle cx="39" cy="13" r="3" fill="#eab308"/>
+                </svg>
+                <h3 class="gift-name">Philips Hue OmniGlow LED Strip (9.8&nbsp;ft)</h3>
+                <p class="gift-note">Warm, diffused ambient lighting strip to upgrade the room setup.</p>
+                <a class="gift-link" href="https://a.co/d/0aviqRQk" target="_blank" rel="nofollow noopener noreferrer">Shop on Amazon <span class="btn-price">~$140</span> <span class="link-arrow">↗</span></a>
+              </div>
+            </article>
+
+            <!-- 4. MSI Portable Monitor -->
+            <article class="present-box wrap-stripes ribbon-crimson">
+              <span class="ribbon-v" aria-hidden="true"></span>
+              <span class="ribbon-h" aria-hidden="true"></span>
+              <img class="present-bow-img" src="textures/bow-crimson.png" alt="" aria-hidden="true">
+              <div class="gift-label">
+                <svg class="label-ornament label-ornament-top" viewBox="0 0 12 12" fill="currentColor" aria-hidden="true"><path d="M6 0l2 4 4 2-4 2-2 4-2-4-4-2 4-2z"/></svg>
+                <svg class="label-ornament label-ornament-bottom" viewBox="0 0 12 12" fill="currentColor" aria-hidden="true"><path d="M6 0l2 4 4 2-4 2-2 4-2-4-4-2 4-2z"/></svg>
+                <svg class="present-icon" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+                  <rect x="6" y="10" width="36" height="23" rx="2" fill="#18271e" stroke="#6c5838" stroke-width="2"/>
+                  <rect x="9.5" y="13.5" width="29" height="16" fill="#254a35"/>
+                  <path d="M12 26 L19 19 L25 23 L31 17 L36 21" stroke="#f4d68c" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M18 33 L15 39 M30 33 L33 39 M12 39 H36" stroke="#8a6c3a" stroke-width="2.2" stroke-linecap="round"/>
+                </svg>
+                <h3 class="gift-name">MSI PRO MP165 E6 15.6&quot; Portable Monitor</h3>
+                <p class="gift-note">Slim 1080p IPS travel display with USB-C for working away from the desk.</p>
+                <a class="gift-link" href="https://a.co/d/0jd4I5na" target="_blank" rel="nofollow noopener noreferrer">Shop on Amazon <span class="btn-price">~$65–$95</span> <span class="link-arrow">↗</span></a>
+              </div>
+            </article>
+
+            <!-- 5. Kahtoola NANOspikes -->
+            <article class="present-box wrap-diamonds ribbon-silver">
+              <span class="ribbon-v" aria-hidden="true"></span>
+              <span class="ribbon-h" aria-hidden="true"></span>
+              <img class="present-bow-img" src="textures/bow-silver.png" alt="" aria-hidden="true">
+              <div class="gift-label">
+                <svg class="label-ornament label-ornament-top" viewBox="0 0 12 12" fill="currentColor" aria-hidden="true"><path d="M6 0l2 4 4 2-4 2-2 4-2-4-4-2 4-2z"/></svg>
+                <svg class="label-ornament label-ornament-bottom" viewBox="0 0 12 12" fill="currentColor" aria-hidden="true"><path d="M6 0l2 4 4 2-4 2-2 4-2-4-4-2 4-2z"/></svg>
+                <svg class="present-icon" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+                  <path d="M8 29 C11 23, 17 20, 23 23 L35 26 C39 27, 41 29, 41 32 H8 Z" fill="#2c353d" stroke="#1a2026" stroke-width="1.8" stroke-linejoin="round"/>
+                  <path d="M13 24 L17 16 L22 22" stroke="#b93844" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M12 32 L12 37 M19 32 L19 37 M26 32 L26 37 M33 32 L33 37 M38 32 L38 36" stroke="#8b96a0" stroke-width="2.2" stroke-linecap="round"/>
+                </svg>
+                <h3 class="gift-name">Kahtoola NANOspikes Traction (Large)</h3>
+                <p class="gift-note">Charcoal tungsten-carbide shoe traction for icy winter road runs.</p>
+                <a class="gift-link" href="https://www.amazon.com/gp/product/B0BW1CPT9J/ref=ox_sc_saved_title_3?smid=AU8KF031TC39C&th=1" target="_blank" rel="nofollow noopener noreferrer">Shop on Amazon <span class="btn-price">~$70</span> <span class="link-arrow">↗</span></a>
+              </div>
+            </article>
+
+            <!-- 6. Anker Nano Travel Adapter (Green Bow + Green Ribbon) -->
+            <article class="present-box wrap-plaid ribbon-emerald">
+              <span class="ribbon-v" aria-hidden="true"></span>
+              <span class="ribbon-h" aria-hidden="true"></span>
+              <img class="present-bow-img" src="textures/bow-emerald.png" alt="" aria-hidden="true">
+              <div class="gift-label">
+                <svg class="label-ornament label-ornament-top" viewBox="0 0 12 12" fill="currentColor" aria-hidden="true"><path d="M6 0l2 4 4 2-4 2-2 4-2-4-4-2 4-2z"/></svg>
+                <svg class="label-ornament label-ornament-bottom" viewBox="0 0 12 12" fill="currentColor" aria-hidden="true"><path d="M6 0l2 4 4 2-4 2-2 4-2-4-4-2 4-2z"/></svg>
+                <svg class="present-icon" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+                  <rect x="13" y="13" width="22" height="26" rx="4" fill="#232c33" stroke="#6c5838" stroke-width="1.8"/>
+                  <path d="M19 8 V13 M29 8 V13" stroke="#b69148" stroke-width="2.6" stroke-linecap="round"/>
+                  <rect x="18" y="19" width="3" height="6" rx="1" fill="#e6dcc6"/>
+                  <rect x="27" y="19" width="3" height="6" rx="1" fill="#e6dcc6"/>
+                  <rect x="20" y="30" width="8" height="3.2" rx="1.6" fill="#cfa968"/>
+                </svg>
+                <h3 class="gift-name">Anker Nano Travel Adapter (5-in-1, 20W)</h3>
+                <p class="gift-note">Ultra-slim universal travel charger with retractable plugs and USB-C.</p>
+                <a class="gift-link" href="https://www.amazon.com/gp/product/B0DHVNPN7J/ref=ox_sc_saved_title_4?smid=A294P4X9EWVXLJ&th=1" target="_blank" rel="nofollow noopener noreferrer">Shop on Amazon <span class="btn-price">~$26</span> <span class="link-arrow">↗</span></a>
+              </div>
+            </article>
+
+            <!-- 7. Xi'an Famous Foods Chili Crisp -->
+            <article class="present-box wrap-holly ribbon-emerald">
+              <span class="ribbon-v" aria-hidden="true"></span>
+              <span class="ribbon-h" aria-hidden="true"></span>
+              <img class="present-bow-img" src="textures/bow-emerald.png" alt="" aria-hidden="true">
+              <div class="gift-label">
+                <svg class="label-ornament label-ornament-top" viewBox="0 0 12 12" fill="currentColor" aria-hidden="true"><path d="M6 0l2 4 4 2-4 2-2 4-2-4-4-2 4-2z"/></svg>
+                <svg class="label-ornament label-ornament-bottom" viewBox="0 0 12 12" fill="currentColor" aria-hidden="true"><path d="M6 0l2 4 4 2-4 2-2 4-2-4-4-2 4-2z"/></svg>
+                <svg class="present-icon" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+                  <rect x="16" y="7" width="16" height="5.5" rx="1.5" fill="#c79b44"/>
+                  <path d="M15 14.5 C13 16.5, 13 19.5, 13 24 V35 C13 38, 15 40, 18 40 H30 C33 40, 35 38, 35 35 V24 C35 19.5, 35 16.5, 33 14.5 Z" fill="#9e1e26" stroke="#6c3926" stroke-width="1.8"/>
+                  <rect x="15.5" y="21" width="17" height="11" rx="1.5" fill="#f7ebd2"/>
+                  <path d="M24 23.2 C26.6 25, 27 28, 24 29.6 C21 28, 21.4 25, 24 23.2 Z" fill="#c9242e"/>
+                  <circle cx="19" cy="36" r="1.3" fill="#f5be6b"/>
+                  <circle cx="24" cy="37" r="1.3" fill="#f5be6b"/>
+                  <circle cx="29" cy="35.5" r="1.3" fill="#f5be6b"/>
+                </svg>
+                <h3 class="gift-name">Xi’an Famous Foods Chili Oil &amp; Crisps (16&nbsp;oz)</h3>
+                <p class="gift-note">The largest size (16 oz jar) of their signature Shaanxi chili crisp.</p>
+                <a class="gift-link" href="https://www.amazon.com/Xian-Famous-Foods-Chili-Crisps/dp/B0DVCHHZVF" target="_blank" rel="nofollow noopener noreferrer">Shop on Amazon <span class="btn-price">16 oz</span> <span class="link-arrow">↗</span></a>
+              </div>
+            </article>
+
+            <!-- 8. Anthony's Malted Milk Powder -->
+            <article class="present-box wrap-snowflakes ribbon-gold">
+              <span class="ribbon-v" aria-hidden="true"></span>
+              <span class="ribbon-h" aria-hidden="true"></span>
+              <img class="present-bow-img" src="textures/bow-gold.png" alt="" aria-hidden="true">
+              <div class="gift-label">
+                <svg class="label-ornament label-ornament-top" viewBox="0 0 12 12" fill="currentColor" aria-hidden="true"><path d="M6 0l2 4 4 2-4 2-2 4-2-4-4-2 4-2z"/></svg>
+                <svg class="label-ornament label-ornament-bottom" viewBox="0 0 12 12" fill="currentColor" aria-hidden="true"><path d="M6 0l2 4 4 2-4 2-2 4-2-4-4-2 4-2z"/></svg>
+                <svg class="present-icon" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+                  <path d="M14 14 H34 L31 39 H17 Z" fill="#ead6b0" stroke="#7c5a2c" stroke-width="1.8" stroke-linejoin="round"/>
+                  <path d="M12 14 H36" stroke="#7c5a2c" stroke-width="2.2" stroke-linecap="round"/>
+                  <path d="M27 7 L24 22" stroke="#b93844" stroke-width="2.2" stroke-linecap="round"/>
+                  <path d="M16.5 23 Q24 20 31.5 23" stroke="#b88842" stroke-width="1.6" fill="none"/>
+                </svg>
+                <h3 class="gift-name">Anthony’s Malted Milk Powder (1.5&nbsp;lb)</h3>
+                <p class="gift-note">Classic malted milk powder for milkshakes, ice cream, and baking.</p>
+                <a class="gift-link" href="https://www.amazon.com/gp/product/B0BQSJ2VQN/ref=ox_sc_act_title_1?smid=A4SI9MKIUKZH0&th=1" target="_blank" rel="nofollow noopener noreferrer">Shop on Amazon <span class="btn-price">~$16</span> <span class="link-arrow">↗</span></a>
+              </div>
+            </article>
+
+            <!-- 9. Terry's Chocolate Oranges (Centered 1:1 Square) -->
+            <article class="present-box wrap-stars ribbon-gold span-center">
+              <span class="ribbon-v" aria-hidden="true"></span>
+              <span class="ribbon-h" aria-hidden="true"></span>
+              <img class="present-bow-img" src="textures/bow-gold.png" alt="" aria-hidden="true">
+              <div class="gift-label">
+                <svg class="label-ornament label-ornament-top" viewBox="0 0 12 12" fill="currentColor" aria-hidden="true"><path d="M6 0l2 4 4 2-4 2-2 4-2-4-4-2 4-2z"/></svg>
+                <svg class="label-ornament label-ornament-bottom" viewBox="0 0 12 12" fill="currentColor" aria-hidden="true"><path d="M6 0l2 4 4 2-4 2-2 4-2-4-4-2 4-2z"/></svg>
+                <svg class="present-icon" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+                  <circle cx="24" cy="26" r="14" fill="#d9721e" stroke="#9e4d0e" stroke-width="1.8"/>
+                  <path d="M24 12 V40 M12.5 19.5 L35.5 32.5 M35.5 19.5 L12.5 32.5" stroke="#8a3e0d" stroke-width="1.4" opacity="0.65"/>
+                  <path d="M24 12 C24 8.5, 28.5 7.5, 31 9 C29 11.2, 26.5 12, 24 12 Z" fill="#3f8549"/>
+                  <circle cx="18.5" cy="20.5" r="2.8" fill="#ffd999" opacity="0.5"/>
+                </svg>
+                <h3 class="gift-name">Terry’s Chocolate Oranges</h3>
+                <p class="gift-note">Classic holiday treat and an easy stocking stuffer.</p>
+                <a class="gift-link" href="https://www.terryschocolate.com" target="_blank" rel="nofollow noopener noreferrer">View Treat <span class="btn-price">~$5</span> <span class="link-arrow">↗</span></a>
+              </div>
+            </article>
+          </div>
         </div>
-        <p>T-shirts, basic sweaters, caps, gloves — closet is completely stocked.</p>
-      </div>
-
-      <div class="naughty-tile">
-        <div class="naughty-tile-header">
-          <span class="naughty-icon">🖼️</span>
-          <h4>Wall Art & Prints</h4>
-        </div>
-        <p>Wall space in NYC is finite and all current walls are accounted for.</p>
-      </div>
-
-      <div class="naughty-tile">
-        <div class="naughty-tile-header">
-          <span class="naughty-icon">🔌</span>
-          <h4>Random Tech & Cables</h4>
-        </div>
-        <p>Chargers, generic earbuds, novelty desk gadgets — reducing e-waste.</p>
-      </div>
-
-      <div class="naughty-tile">
-        <div class="naughty-tile-header">
-          <span class="naughty-icon">🧴</span>
-          <h4>Lotions & Skincare</h4>
-        </div>
-        <p>Very sensitive skin, so I carefully source all my own skincare products.</p>
-      </div>
-    </div>
-
-    <!-- Shop by Budget (Renamed & Structured) -->
-    <h2 class="section-heading">Shop by Budget</h2>
-    <p class="section-intro-text">Planned gift tiers for when items are selected:</p>
-
-    <div class="budget-grid">
-      <div class="budget-card">
-        <div class="budget-header">
-          <h3 class="budget-title">Big Ticket Items</h3>
-          <span class="budget-badge">$100+</span>
-        </div>
-        <p class="budget-desc">Long-term lifestyle, design, and studio upgrades.</p>
-      </div>
-
-      <div class="budget-card">
-        <div class="budget-header">
-          <h3 class="budget-title">Seasonal Standouts</h3>
-          <span class="budget-badge">$50 – $100</span>
-        </div>
-        <p class="budget-desc">Quality knitwear, technical layers, and everyday carry.</p>
-      </div>
-
-      <div class="budget-card">
-        <div class="budget-header">
-          <h3 class="budget-title">Everyday Essentials</h3>
-          <span class="budget-badge">Under $50</span>
-        </div>
-        <p class="budget-desc">Coffee accessories, kitchen goods, and photography gear.</p>
-      </div>
-
-      <div class="budget-card">
-        <div class="budget-header">
-          <h3 class="budget-title">Stocking Stuffers</h3>
-          <span class="budget-badge">Small & Joyful</span>
-        </div>
-        <p class="budget-desc">Reese's, chocolate oranges, and fitness pantry staples.</p>
-      </div>
-    </div>
-
-    <!-- Preferences & Guidelines (No Clothing Sizes) -->
-    <h2 class="section-heading">Preferences & Guidelines</h2>
-    <div class="preferences-grid">
-      <div class="pref-item">
-        <div class="label">Color Palette</div>
-        <div class="val">Neutrals, Charcoal & Evergreen</div>
-      </div>
-      <div class="pref-item">
-        <div class="label">Reading Format</div>
-        <div class="val">Kindle / Digital Only</div>
-      </div>
-      <div class="pref-item">
-        <div class="label">Consumables</div>
-        <div class="val">Whole Bean Specialty Coffee</div>
-      </div>
-      <div class="pref-item">
-        <div class="label">Gift Cards</div>
-        <div class="val">Aesop, Buck Mason, Amazon</div>
-      </div>
+      </section>
     </div>
 
     <footer class="page-footer">
-      <p>Jordan Broihier · Christmas 2026 Wishlist · Private Link</p>
+      <p>Jordan Broihier · Christmas 2026</p>
+      <p>Private link. Please don’t share broadly.</p>
     </footer>
 
   </main>
 
   <script src="giftguide.js"></script>
+  <script>
+    /* Smooth interpolated scroll (desktop wheel inertia + silky parchment unroll & gold tree shine) */
+    (function () {
+      const root = document.documentElement;
+      const scrollClip = document.getElementById('naughty-scroll-clip');
+      const naughtyPaper = document.getElementById('naughty-paper');
+      const niceReveal = document.getElementById('nice-reveal-wrap');
+      const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+      if (reducedMotion) {
+        if (scrollClip) scrollClip.style.maxHeight = 'none';
+        if (niceReveal) niceReveal.classList.add('is-revealed');
+        return;
+      }
+
+      let currentScroll = window.scrollY || window.pageYOffset || 0;
+      let targetScroll = currentScroll;
+      let wheelActive = false;
+      let animScroll = currentScroll;
+      let rafId = null;
+
+      function getMaxScroll() {
+        return Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
+      }
+
+      function applyVisuals(y) {
+        const maxScroll = getMaxScroll();
+        const progress = Math.min(1, Math.max(0, y / maxScroll));
+
+        // 1. Sweeping gold shine across the Christmas tree wallpaper
+        root.style.setProperty('--shine-x', (15 + progress * 75).toFixed(2) + '%');
+        root.style.setProperty('--shine-y', (10 + progress * 80).toFixed(2) + '%');
+
+        // 2. Smooth parchment scroll unroll animation
+        if (scrollClip && naughtyPaper) {
+          const fullHeight = naughtyPaper.scrollHeight;
+          const titleEl = document.getElementById('naughty-heading');
+          const paperRect = naughtyPaper.getBoundingClientRect();
+          const titleBottom = titleEl
+            ? Math.ceil(titleEl.getBoundingClientRect().bottom - paperRect.top + 22)
+            : 120;
+          const minVisible = Math.min(fullHeight, Math.max(105, titleBottom));
+          const unrollProgress = Math.min(1, Math.max(0, y / 280));
+          const currentHeight = minVisible + (fullHeight - minVisible) * unrollProgress;
+          scrollClip.style.maxHeight = unrollProgress >= 0.995
+            ? (fullHeight + 40) + 'px'
+            : currentHeight.toFixed(1) + 'px';
+        }
+
+        // 3. Reveal The Nice List only after the user begins scrolling The Naughty List
+        if (niceReveal) {
+          if (y > 40) {
+            niceReveal.classList.add('is-revealed');
+          } else {
+            niceReveal.classList.remove('is-revealed');
+          }
+        }
+      }
+
+      function tick() {
+        let needsMore = false;
+
+        // Smooth wheel interpolation on desktop mouse-wheel
+        if (wheelActive) {
+          const diff = targetScroll - currentScroll;
+          if (Math.abs(diff) > 0.4) {
+            currentScroll += diff * 0.14;
+            window.scrollTo({ top: currentScroll, behavior: 'instant' });
+            needsMore = true;
+          } else {
+            currentScroll = targetScroll;
+            window.scrollTo({ top: currentScroll, behavior: 'instant' });
+            wheelActive = false;
+          }
+        }
+
+        // Smooth visual interpolation for parchment unroll & gold shine (works on touch + wheel)
+        const actualY = window.scrollY || window.pageYOffset || 0;
+        const vDiff = actualY - animScroll;
+        if (Math.abs(vDiff) > 0.35) {
+          animScroll += vDiff * 0.18;
+          needsMore = true;
+        } else {
+          animScroll = actualY;
+        }
+
+        applyVisuals(animScroll);
+
+        if (needsMore) {
+          rafId = window.requestAnimationFrame(tick);
+        } else {
+          rafId = null;
+        }
+      }
+
+      function startLoop() {
+        if (!rafId) {
+          rafId = window.requestAnimationFrame(tick);
+        }
+      }
+
+      // Desktop mouse-wheel smooth inertia (preserves native pinch-zoom & touch scroll)
+      window.addEventListener('wheel', function (e) {
+        if (e.ctrlKey || e.metaKey) return;
+        e.preventDefault();
+        if (!wheelActive) {
+          currentScroll = window.scrollY || window.pageYOffset || 0;
+          targetScroll = currentScroll;
+          wheelActive = true;
+        }
+        const delta = e.deltaMode === 1 ? e.deltaY * 32 : e.deltaY;
+        targetScroll = Math.max(0, Math.min(getMaxScroll(), targetScroll + delta));
+        startLoop();
+      }, { passive: false });
+
+      // Cancel wheel inertia if user drags scrollbar, uses touch, or presses keys
+      window.addEventListener('touchstart', function () { wheelActive = false; }, { passive: true });
+      window.addEventListener('pointerdown', function () { wheelActive = false; }, { passive: true });
+      window.addEventListener('keydown', function () { wheelActive = false; }, { passive: true });
+
+      window.addEventListener('scroll', function () {
+        if (!wheelActive) {
+          currentScroll = window.scrollY || window.pageYOffset || 0;
+          targetScroll = currentScroll;
+        }
+        startLoop();
+      }, { passive: true });
+
+      window.addEventListener('resize', function () { applyVisuals(window.scrollY || 0); }, { passive: true });
+      window.addEventListener('load', function () { applyVisuals(window.scrollY || 0); });
+      applyVisuals(animScroll);
+    })();
+  </script>
 </body>
 </html>

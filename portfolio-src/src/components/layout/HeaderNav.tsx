@@ -11,7 +11,7 @@ export const HeaderNav: React.FC<HeaderNavProps> = () => {
   return (
     <header id="top-nav">
       <a className="logo" href="../index.html" style={{ textDecoration: 'none', color: 'inherit' }}>
-        JJB.
+        JJB
       </a>
 
       <button

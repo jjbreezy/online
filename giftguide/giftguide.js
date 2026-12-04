@@ -8,8 +8,7 @@
     'use strict';
 
     const STORAGE_KEY = 'jjb_giftguide_auth';
-    // SHA-256 hash of 'holidays2025'
-    const VALID_HASH = '37b0ba761e39a65ade97e0a4811c0f1dd7ab064aace9355df188d13598f0b41c';
+    const VALID_HASH = '158a323a7ba44870f23d96f1516dd70aa48e9a72db4ebb026b0a89e212a208ab';
 
     async function sha256(str) {
         const encoder = new TextEncoder();
@@ -73,9 +72,10 @@
 
         if (togglePassBtn && passInput) {
             togglePassBtn.addEventListener('click', () => {
-                const type = passInput.getAttribute('type') === 'password' ? 'text' : 'password';
-                passInput.setAttribute('type', type);
-                togglePassBtn.textContent = type === 'password' ? '👁️' : '🙈';
+                const isPassword = passInput.getAttribute('type') === 'password';
+                passInput.setAttribute('type', isPassword ? 'text' : 'password');
+                togglePassBtn.textContent = isPassword ? 'Hide' : 'Show';
+                togglePassBtn.setAttribute('aria-pressed', String(isPassword));
             });
         }
 
@@ -116,7 +116,7 @@
             if (passInput) passInput.focus();
         }
 
-        const allowedRedirects = ['2026.html', 'birthday26.html', '2025.html', '2024.html'];
+        const allowedRedirects = ['2026.html', '2025.html', '2024.html'];
 
         if (isAuthenticated()) {
             // Check if there was a redirect query parameter
